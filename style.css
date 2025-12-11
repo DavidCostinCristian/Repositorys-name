@@ -1,0 +1,10 @@
+body{
+    color:rgb(165, 108, 42);
+    text-align:center;
+    background:lightblue;
+    font-family: 'Arial';
+}
+img{
+    height: 100px;
+    width: 100px
+}
